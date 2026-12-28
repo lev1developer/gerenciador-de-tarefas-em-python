@@ -60,6 +60,7 @@ while True:
             print(tabela)
 
     elif opcao == "6":
+        print("Saindo do programa...")
         break
 
     else:
